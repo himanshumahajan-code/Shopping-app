@@ -1,1 +1,1 @@
-print("this is a python code for the app")
+print("this is not a python code for the app")
