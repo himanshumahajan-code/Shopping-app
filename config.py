@@ -1,1 +1,1 @@
-price = 900
+price = 850
